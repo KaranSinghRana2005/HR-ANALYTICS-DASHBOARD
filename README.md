@@ -20,8 +20,8 @@ It helps in understanding key HR metrics like attrition, employee performance, a
 
 
 🛠️ Tools & Technologies
-Power BI
-SQL (if used)
+Power BI,
+SQL (if used),
 Excel
 
 
